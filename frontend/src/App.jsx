@@ -168,7 +168,7 @@ export default function App() {
       const form = new FormData()
       form.append('file', file)
 
-      const res = await fetch('http://localhost:8000/process', {
+      const res = await fetch('https://doc-agent-pipeline.onrender.com/process', {
         method: 'POST',
         body: form,
       })
